@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Viajes / Destino aleatorio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app"></main>
+    <section class="hero"></section>
+    <div class="logo">
+        <h1>Mis Viajes</h1>
+    </div>
+    <section class="card">
+        <h2 class="title"> Dónde viajamos</h2>
+        <p> Pulsa el boton y tendras un destino sorpresa </p>
+
+    </section>
+    <div class="grid">
+        <select id="Aeropuerto">
+            <option value="">Aeropuerto de salida</option>
+            <option value="Madrid">Madrid</option>
+            <option value="Barcelona">Barcelona</option>
+        </select>
+
+        <div class="actions">
+            <button id="random-button">Elegir destino</button>
+        </div>
+        <section>
+            <section class="card" id="resultCard" hidden>
+                <div class="result">
+                    <div class="result-left">
+                        <h3 id="resultTitle">Destino</h3>
+                    </div>
+                    <div class="chip">
+                        <span class="chip" id="resultType">Tipo</span>
+                        <span class="chip" id="resultBudget">Presupuesto</span>
+                        <span class="chip" id="resultAirpod" hidden>Aeropuerto</span>
+                    </div>
+                </div>
+            </section>
+
+            <div id="hola"></div>
+
+</body>
+<script type="module" src="script.js"></script>
+
+</html>

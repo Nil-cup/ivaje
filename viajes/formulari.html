@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis Viajes</title>
+    <link rel="stylesheet" href="formulari.css" />
+</head>
+
+<body>
+    <main class="app">
+
+        <section class="hero">
+            <div class="logo"></div>
+            <div>
+                <h1>Mis Viajes</h1>
+                <p>Organiza tus destinos</p>
+            </div>
+        </section>
+
+        <section class="card form">
+            <div class="grid">
+                <input id="input" type="text" placeholder="Destino">
+                <input id="aeropuerto" type="text" placeholder="Aeropuerto de salida">
+                <input id="imatge" type="text" placeholder="url">
+                <input id="descripcio" type="text" placeholder="Descripció">
+            </div>
+            <button id="add-button">Añadir</button>
+        </section>
+
+        <section class="card">
+            <ul id="output" class="list"></ul>
+        </section>
+
+    </main>
+
+    <script type="module" src="formulari.js"></script>
+</body>
